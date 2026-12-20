@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💜 Olá, eu sou a Heloísa!
+# 💜 Olá, eu sou a Helo!
 
 ### `Estudante de Engenharia de Software | Desenvolvedora em formação`
 
