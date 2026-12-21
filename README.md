@@ -5,14 +5,14 @@
 ### Estudante de Engenharia de Software | Desenvolvedora em formação
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=87CEEB&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+no+mundo+da+tecnologia;Tecnologia+para+ajudar+as+pessoas;Vem+conhecer+um+pouquinho+mais+de+mim!" alt="Animação de apresentação" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=87CEEB&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+no+mundo+da+tecnologia;Tecnologia+para+ajudar+as+pessoas" alt="Animação de apresentação" />
 </p>
 
 </div>
 
 ---
 
-## 🙇‍♀️ Sobre mim
+## 🙇‍♀️ Sobre mim - Vem conhecer um pouquinho de mim!
 
 - Estudante do **7º semestre de Engenharia de Software na UniCesumar**.
 - Tenho interesse em desenvolvimento **Back-end** e também em **Front-end**.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 🛠️ Tecnologias e ferramentas - Minha caixa de ferramentas tech!
 
 Tecnologias com as quais tive contato durante os estudos:
 
@@ -60,7 +60,7 @@ Reuni minhas atividades e projetos acadêmicos em repositórios por tema:
 
 ---
 
-## 🌐 Portfólio e contato - Vamos bater um papo!
+## 🌐 Portfólio e contato - Vamos bater um papo?
 
 <div align="center">
 
