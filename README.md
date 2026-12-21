@@ -1,11 +1,11 @@
 <div align="center">
 
-# 💜 Olá, eu sou a Heloísa!
+# 👩‍💻 Olá, eu sou a Helo!
 
 ### Estudante de Engenharia de Software | Desenvolvedora em formação
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+em+tecnologia;Tecnologia+para+ajudar+pessoas" alt="Animação de apresentação" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=87CEEB&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+em+tecnologia;Tecnologia+para+ajudar+pessoas" alt="Animação de apresentação" />
 </p>
 
 </div>
@@ -14,12 +14,11 @@
 
 ## 👩🏻‍💻 Sobre mim
 
-- 🎓 Estudante do **6º semestre de Engenharia de Software na UniCesumar**.
-- 💻 Tenho interesse em desenvolvimento **Back-end** e também em **Front-end**.
-- ☕ Tenho contato com Java e estudo continuamente outras tecnologias.
-- 🌱 Gosto de aprender na prática, colaborar em projetos e desenvolver soluções.
-- 🤝 Valorizo organização, comunicação, trabalho em equipe e aprendizado contínuo.
-- 💡 Meu objetivo é ajudar pessoas por meio da tecnologia.
+- Estudante do **7º semestre de Engenharia de Software na UniCesumar**.
+- Tenho interesse em desenvolvimento **Back-end** e também em **Front-end**.
+- Gosto de aprender na prática, colaborar em projetos e desenvolver soluções.
+- Valorizo organização, comunicação, trabalho em equipe e aprendizado contínuo.
+- Meu objetivo é ajudar pessoas por meio da tecnologia.
 
 ---
 
