@@ -12,7 +12,7 @@
 
 ---
 
-## 👩🏻‍💻 Sobre mim
+## 🙇‍♀️ Sobre mim
 
 - Estudante do **7º semestre de Engenharia de Software na UniCesumar**.
 - Tenho interesse em desenvolvimento **Back-end** e também em **Front-end**.
