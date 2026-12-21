@@ -34,9 +34,9 @@ Tecnologias com as quais tive contato durante os estudos:
 
 ---
 
-## 📁 Repositórios organizados
+## 📁 Repositórios organizados - Quer dar uma olhada?
 
-Reuni minhas atividades e projetos acadêmicos em repositórios por tema, quer dar uma olhada?
+Reuni minhas atividades e projetos acadêmicos em repositórios por tema:
 
 <div align="center">
 
