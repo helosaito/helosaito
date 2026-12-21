@@ -36,7 +36,7 @@ Tecnologias com as quais tive contato durante os estudos:
 
 ## 📁 Repositórios organizados
 
-Reuni minhas atividades e projetos acadêmicos em repositórios por tema:
+Reuni minhas atividades e projetos acadêmicos em repositórios por tema, quer dar uma olhada?
 
 <div align="center">
 
@@ -60,7 +60,7 @@ Reuni minhas atividades e projetos acadêmicos em repositórios por tema:
 
 ---
 
-## 🌐 Portfólio e contato
+## 🌐 Portfólio e contato - Vamos bater um papo!
 
 <div align="center">
 
