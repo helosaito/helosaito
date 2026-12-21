@@ -45,7 +45,7 @@ Reuni minhas atividades e projetos acadêmicos em repositórios por tema:
   <img src="https://img.shields.io/badge/Programação%20Avançada-Java%20%7C%20Spring-8B5CF6?style=for-the-badge" alt="Programação Avançada" />
 </a>
 <a href="https://github.com/helosaito/Projetos-web">
-  <img src="https://img.shields.io/badge/Projetos-Web- A78BFA?style=for-the-badge" alt="Projetos Web" />
+  <img src="https://img.shields.io/badge/Projetos-Web-A78BFA?style=for-the-badge" alt="Projetos Web" />
 </a>
 <a href="https://github.com/helosaito/Atividades-testes-de-software-2026">
   <img src="https://img.shields.io/badge/Testes%20de%20Software-JUnit%20%7C%20Playwright-7C3AED?style=for-the-badge" alt="Testes de Software" />
