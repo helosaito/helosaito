@@ -5,7 +5,7 @@
 ### Estudante de Engenharia de Software | Desenvolvedora em formação
 
 <p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=87CEEB&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+em+tecnologia;Tecnologia+para+ajudar+pessoas" alt="Animação de apresentação" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=87CEEB&center=true&vCenter=true&width=520&lines=Bem-vindo(a)+ao+meu+GitHub!;Aprendendo+e+evoluindo+no+mundo+da+tecnologia;Tecnologia+para+ajudar+as+pessoas;Vem+conhecer+um+pouquinho+mais+de+mim!" alt="Animação de apresentação" />
 </p>
 
 </div>
